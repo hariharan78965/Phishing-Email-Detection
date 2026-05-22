@@ -1,0 +1,155 @@
+{
+  "classifier": "linear_svc",
+  "train_size": 52,
+  "test_size": 18,
+  "accuracy": 0.9444,
+  "precision": 1.0,
+  "recall": 0.8889,
+  "f1_score": 0.9412,
+  "roc_auc": null,
+  "cv_mean_accuracy": 0.9571,
+  "cv_std_accuracy": 0.035,
+  "confusion_matrix": {
+    "TP": 8,
+    "TN": 9,
+    "FP": 0,
+    "FN": 1
+  },
+  "classification_report": {
+    "Safe": {
+      "precision": 0.9,
+      "recall": 1.0,
+      "f1-score": 0.9473684210526315,
+      "support": 9.0
+    },
+    "Phishing": {
+      "precision": 1.0,
+      "recall": 0.8888888888888888,
+      "f1-score": 0.9411764705882353,
+      "support": 9.0
+    },
+    "accuracy": 0.9444444444444444,
+    "macro avg": {
+      "precision": 0.95,
+      "recall": 0.9444444444444444,
+      "f1-score": 0.9442724458204335,
+      "support": 18.0
+    },
+    "weighted avg": {
+      "precision": 0.9500000000000001,
+      "recall": 0.9444444444444444,
+      "f1-score": 0.9442724458204333,
+      "support": 18.0
+    }
+  },
+  "test_predictions": [
+    {
+      "text": "Bank Account Suspended. Suspicious activity detected. Login immediately at http://bank-secure.ml/ver...",
+      "actual": 1,
+      "predicted": 1,
+      "correct": true
+    },
+    {
+      "text": "Flight confirmation Chicago to NYC. Flight UA2241 departs Chicago O'Hare at 7:45am and arrives JFK a...",
+      "actual": 0,
+      "predicted": 0,
+      "correct": true
+    },
+    {
+      "text": "Amazon package delivered today at 2:14pm left at the front door. Contact Amazon customer service if ...",
+      "actual": 0,
+      "predicted": 0,
+      "correct": true
+    },
+    {
+      "text": "Library book Deep Learning by Goodfellow is due back tomorrow. Renew online at library.edu or return...",
+      "actual": 0,
+      "predicted": 0,
+      "correct": true
+    },
+    {
+      "text": "Claim your prize or lose $1000 today. URGENT: Click this link immediately. Verify your SSN and credi...",
+      "actual": 1,
+      "predicted": 1,
+      "correct": true
+    },
+    {
+      "text": "Google Account Security Warning. Someone tried to sign in. Verify your identity now at http://google...",
+      "actual": 1,
+      "predicted": 1,
+      "correct": true
+    },
+    {
+      "text": "Final warning pay outstanding balance of $892. Pay at http://debt-collect.cf/pay or legal action in ...",
+      "actual": 1,
+      "predicted": 1,
+      "correct": true
+    },
+    {
+      "text": "Your GitHub pull request was merged. PR feature/user-auth was successfully merged into main. CI pipe...",
+      "actual": 0,
+      "predicted": 0,
+      "correct": true
+    },
+    {
+      "text": "WINNER! You have been selected. Congratulations! You won $500 gift card. Claim your prize now at htt...",
+      "actual": 1,
+      "predicted": 1,
+      "correct": true
+    },
+    {
+      "text": "FINAL NOTICE: PayPal detected fraud. Your funds of $4200 will be seized unless you verify at http://...",
+      "actual": 1,
+      "predicted": 1,
+      "correct": true
+    },
+    {
+      "text": "Annual performance review cycle opens next Monday. Please complete your self-assessment by June 28. ...",
+      "actual": 0,
+      "predicted": 0,
+      "correct": true
+    },
+    {
+      "text": "IRS Tax Refund Notification. You are eligible for a tax refund of $3291. To claim provide your bank ...",
+      "actual": 1,
+      "predicted": 1,
+      "correct": true
+    },
+    {
+      "text": "Once-in-a-lifetime investment in our offshore fund guarantees 40% returns. Transfer $5000 seed money...",
+      "actual": 1,
+      "predicted": 0,
+      "correct": false
+    },
+    {
+      "text": "Friendly reminder that the team outing is this Friday at 6pm. We are meeting at the bowling alley on...",
+      "actual": 0,
+      "predicted": 0,
+      "correct": true
+    },
+    {
+      "text": "Your AWS bill for May 2024 is $342.17. Top services: EC2 $187.40, S3 $62.80, RDS $91.97. Review at c...",
+      "actual": 0,
+      "predicted": 0,
+      "correct": true
+    },
+    {
+      "text": "Action Required: Update your billing information immediately. Your payment method has expired. Visit...",
+      "actual": 1,
+      "predicted": 1,
+      "correct": true
+    },
+    {
+      "text": "Domain example.com expires in 30 days. Login to namecheap.com to renew. No urgency but good to plan ...",
+      "actual": 0,
+      "predicted": 0,
+      "correct": true
+    },
+    {
+      "text": "Code review requested for OAuth2 login PR. Please review by EOD Thursday. Changes touch auth middlew...",
+      "actual": 0,
+      "predicted": 0,
+      "correct": true
+    }
+  ]
+}
