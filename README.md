@@ -1,4 +1,4 @@
-# PhishGuard — Terminal Phishing Email Detector
+# PhishGuard — Phishing Email Detector
 
 A fully terminal-based machine learning application that classifies emails as
 **Phishing** or **Safe** — no web browser, no localhost, just Python in your terminal.
